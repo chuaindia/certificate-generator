@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Certificate Generator</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="controls">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="event" placeholder="Event">
+    <input type="text" id="date" placeholder="Date">
+
+    <br><br>
+    <button onclick="generate()">Generate Single</button>
+    <button onclick="generateFromJSON()">Generate from JSON</button>
+
+    <br><br>
+    <input type="text" id="confirmDelete" placeholder="Type DELETE to enable download">
+    <button onclick="downloadPDF()">Download PDF</button>
+</div>
+
+<div id="certificate">
+
+    <!-- HEADER -->
+    <div class="header">
+         <!-- lEFT LOGO -->
+        <div class="logo-box"><img src="logo.png"></div>
+        <div class="college-text">
+            <h2>Syamaprasad Institute of Technology & Management</h2>
+           <p class="affiliation">Affiliated to MAKAUT, West Bengal and approved by AICTE, Government of India</p>
+        </div>
+         <!-- RIGHT LOGO -->
+        <div class="logo-box"><img src="klarice.png"></div>
+    </div>
+
+    <!-- WATERMARK -->
+    <div class="watermark"></div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        
+        <p class="italic">This is to certify that</p>
+
+        <h1 id="certName">STUDENT NAME</h1>
+
+        <p class="italic">has actively participated in the Seminar on</p>
+
+        <p class="event">
+            <span id="certEvent">MENTAL HEALTH AWARENESS </span></p>
+            <p class="italic">  held on 
+            <span id="certDate">13th January, 2026 in association with</span></p>
+            <p><span id="certEvent">KLARICE ACADEMY</span></p>
+        </p>
+
+        </div>
+
+    <!-- SIGNATURES -->
+    <div class="signatures">
+    <div class="principal">
+        <img src="sign_principal.png">
+        <p>Principal</p>
+    </div>
+
+    <div class="director">
+        <img src="sign_director.png">
+        <p>Director</p>
+    </div>
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
